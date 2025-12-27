@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blogging Platform API", "Blogging Platform API.csproj", "{668F8F5C-A8C1-43D6-A2AA-3B6479F3BEAA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{668F8F5C-A8C1-43D6-A2AA-3B6479F3BEAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{668F8F5C-A8C1-43D6-A2AA-3B6479F3BEAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{668F8F5C-A8C1-43D6-A2AA-3B6479F3BEAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{668F8F5C-A8C1-43D6-A2AA-3B6479F3BEAA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
